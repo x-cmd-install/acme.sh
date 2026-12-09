@@ -1,44 +1,15 @@
-- repo: slackbuilds
-  srcname: network/acme.sh
-  visiblename: network/acme.sh
+- repo: openbsd
+  srcname: security/acme.sh
+  binname: acme.sh
+  visiblename: security/acme.sh
   version: 3.1.7
   origversion: null
   status: newest
-  categories:
-    - network
-- repo: chocolatey
-  binname: acme-sh
-  visiblename: acme.sh
-  version: 3.1.7
-  origversion: null
-  status: newest
-  summary: A pure Unix shell script implementing ACME client protocol
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: acme.sh
-  binnames:
-    - acme.sh
-  visiblename: acme.sh
-  version: 3.1.1
-  origversion: 3.1.1-1
-  status: outdated
+  summary: pure Unix shell script implementing ACME client protocol
   maintainers:
-    - kapouer@melix.org
+    - kirill@korins.ky
   categories:
-    - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: acme.sh
-  binnames:
-    - acme.sh
-  visiblename: acme.sh
-  version: 3.1.0
-  origversion: 3.1.0-4
-  status: outdated
-  maintainers:
-    - kapouer@melix.org
-  categories:
-    - universe/misc
+    - security
 - repo: alpine_3_18
   subrepo: community
   srcname: acme.sh
@@ -52,6 +23,13 @@
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-only
+- repo: chocolatey
+  binname: acme-sh
+  visiblename: acme.sh
+  version: 3.1.7
+  origversion: null
+  status: newest
+  summary: A pure Unix shell script implementing ACME client protocol
 - repo: alpine_3_19
   subrepo: community
   srcname: acme.sh
@@ -130,6 +108,19 @@
     - fcolista@alpinelinux.org
   licenses:
     - GPL-3.0-only
+- repo: alpine_3_25
+  subrepo: community
+  srcname: acme.sh
+  binname: acme.sh
+  visiblename: acme.sh
+  version: 3.1.7
+  origversion: 3.1.7-r0
+  status: newest
+  summary: ACME Shell script, an acme client alternative to certbot
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - GPL-3.0-only
 - repo: alpine_edge
   subrepo: community
   srcname: acme.sh
@@ -178,8 +169,8 @@
     - jvybihal@aur
   licenses:
     - GPL3
-- repo: parrot
-  subrepo: parrot/main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: acme.sh
   binnames:
     - acme.sh
@@ -354,19 +345,6 @@
     - GPL-3
   categories:
     - app-crypt
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: acme.sh
-  binnames:
-    - acme.sh
-  visiblename: acme.sh
-  version: 3.1.1
-  origversion: 3.1.1-1
-  status: outdated
-  maintainers:
-    - kapouer@melix.org
-  categories:
-    - misc
 - repo: liguros_develop
   srcname: app-crypt/acme-sh
   visiblename: app-crypt/acme-sh
@@ -471,6 +449,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: acme-sh
+  visiblename: acme.sh
+  version: 3.1.7
+  origversion: null
+  status: newest
+  summary: Pure Unix shell script implementing ACME client protocol
+  maintainers:
+    - prinn.dev@pm.me
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: acme-sh
   visiblename: acme.sh
@@ -482,18 +471,6 @@
     - prinn.dev@pm.me
   licenses:
     - GPL-3.0-only
-- repo: openbsd
-  srcname: security/acme.sh
-  binname: acme.sh
-  visiblename: security/acme.sh
-  version: 3.1.7
-  origversion: null
-  status: newest
-  summary: pure Unix shell script implementing ACME client protocol
-  maintainers:
-    - kirill@korins.ky
-  categories:
-    - security
 - repo: openwrt_23_05_x86_64
   subrepo: packages
   srcname: feeds/packages/net/acme-acmesh
@@ -542,6 +519,32 @@
     - toke@toke.dk
   categories:
     - net
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: acme.sh
+  binnames:
+    - acme.sh
+  visiblename: acme.sh
+  version: 3.1.1
+  origversion: 3.1.1-1
+  status: outdated
+  maintainers:
+    - kapouer@melix.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: acme.sh
+  binnames:
+    - acme.sh
+  visiblename: acme.sh
+  version: 3.1.1
+  origversion: 3.1.1-1
+  status: outdated
+  maintainers:
+    - kapouer@melix.org
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
   srcname: security/acmesh
   binname: acmesh
@@ -570,9 +573,9 @@
   srcname: security/acmesh
   binname: acmesh
   visiblename: security/acmesh
-  version: 3.1.6
+  version: 3.1.7
   origversion: null
-  status: outdated
+  status: newest
   summary: Let's Encrypt ACME client in shell script
   maintainers:
     - ryoon@netbsd.org
@@ -618,6 +621,27 @@
     - kapouer@melix.org
   categories:
     - misc
+- repo: slackbuilds
+  srcname: network/acme.sh
+  visiblename: network/acme.sh
+  version: 3.1.7
+  origversion: null
+  status: newest
+  categories:
+    - network
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: acme.sh
+  binnames:
+    - acme.sh
+  visiblename: acme.sh
+  version: 3.1.0
+  origversion: 3.1.0-4
+  status: outdated
+  maintainers:
+    - kapouer@melix.org
+  categories:
+    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: acme.sh
