@@ -14,11 +14,11 @@ x install acme.sh
 
 ## Code insight
 
-Total: **54,211** lines of code across **314** files in the top 5 languages.
+Total: **54,546** lines of code across **315** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 54,128 | 7,555 | 9,672 | 308 |
+| Sh | 54,463 | 7,610 | 9,728 | 309 |
 | Dockerfile | 83 | 1 | 15 | 1 |
 | Markdown | 0 | 1,032 | 361 | 5 |
 
@@ -40,43 +40,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.1.7` (2026-11-19)
-- **Last commit**: 2026-12-07
+- **Latest**: `3.1.8` (2026-12-10)
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 48,036 · **Forks**: 5,718 · **Open issues**: 3,861 · **Contributors**: 699
+- **Stars**: 48,044 · **Forks**: 5,720 · **Open issues**: 3,861 · **Contributors**: 703
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 1713 · **Open PRs**: 59 · **Closed issues**: 3817 · **Open issues**: 44 · **Commits**: 6989
+- **Releases**: 52 · **Merged PRs**: 1715 · **Open PRs**: 60 · **Closed issues**: 3817 · **Open issues**: 44 · **Commits**: 7004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 20 | 6 | 46 | 3 | 46 |
-| last60d | 2026-10-10 | 1 | 50 | 8 | 91 | 5 | 73 |
-| 90d | 2026-09-10 | 3 | 63 | 16 | 126 | 7 | 103 |
-| last180d | 2026-06-12 | 4 | 128 | 25 | 238 | 12 | 329 |
-| 360d | 2025-12-14 | 5 | 214 | 39 | 403 | 22 | 523 |
-| last720d | 2024-12-19 | 7 | 339 | 48 | 680 | 32 | 1152 |
-
-## Distribution status
-
-Reported by **57** distros on [repology.org](https://repology.org/project/acme.sh). **16** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.1.7+~0.0.09bf203+~0.0.08572b0` | incorrect |
-| Debian 14 | `3.1.7+~0.0.09bf203+~0.0.08572b0` | incorrect |
-| Debian 13 | `3.1.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.1.2+~cs0.0.20251126` | ⚠️ outdated |
-| Arch | `3.1.7` | ✅ latest |
-| Homebrew | `3.1.7` | ✅ latest |
-| Nix unstable | `3.1.7` | ✅ latest |
-| Void | `3.1.7` | ✅ latest |
-| Alpine edge | `3.1.7` | ✅ latest |
+| 30d | 2026-11-10 | 2 | 22 | 7 | 45 | 3 | 54 |
+| last60d | 2026-10-11 | 2 | 49 | 9 | 87 | 5 | 84 |
+| 90d | 2026-09-11 | 4 | 65 | 16 | 126 | 7 | 114 |
+| last180d | 2026-06-13 | 5 | 130 | 26 | 238 | 12 | 340 |
+| 360d | 2025-12-15 | 6 | 216 | 40 | 403 | 22 | 534 |
+| last720d | 2024-12-20 | 8 | 340 | 49 | 679 | 32 | 1167 |
 
 ## Improve this data
 
@@ -87,4 +71,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:14:58Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:09:24Z._
