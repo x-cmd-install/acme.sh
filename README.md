@@ -14,13 +14,13 @@ x install acme.sh
 
 ## Code insight
 
-Total: **55,017** lines of code across **316** files in the top 5 languages.
+Total: **55,166** lines of code across **316** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 54,934 | 7,665 | 9,759 | 310 |
+| Sh | 55,083 | 7,708 | 9,762 | 310 |
 | Dockerfile | 83 | 1 | 15 | 1 |
-| Markdown | 0 | 1,049 | 371 | 5 |
+| Markdown | 0 | 1,054 | 375 | 5 |
 
 ## OpenSSF Scorecard
 
@@ -41,26 +41,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.1.8` (2026-12-10)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 48,066 · **Forks**: 5,723 · **Open issues**: 3,873 · **Contributors**: 706
+- **Stars**: 48,072 · **Forks**: 5,723 · **Open issues**: 3,880 · **Contributors**: 706
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1720 · **Open PRs**: 61 · **Closed issues**: 3825 · **Open issues**: 48 · **Commits**: 7020
+- **Releases**: 52 · **Merged PRs**: 1721 · **Open PRs**: 61 · **Closed issues**: 3829 · **Open issues**: 51 · **Commits**: 7029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 18 | 6 | 30 | 7 | 48 |
-| last60d | 2026-10-20 | 2 | 44 | 11 | 79 | 9 | 89 |
-| 90d | 2026-09-20 | 3 | 62 | 17 | 118 | 10 | 117 |
-| last180d | 2026-06-22 | 5 | 129 | 25 | 237 | 15 | 350 |
-| 360d | 2025-12-24 | 6 | 213 | 41 | 397 | 25 | 522 |
-| last720d | 2024-12-29 | 8 | 341 | 49 | 683 | 36 | 1149 |
+| 30d | 2026-11-20 | 1 | 19 | 6 | 34 | 10 | 56 |
+| last60d | 2026-10-21 | 2 | 43 | 11 | 77 | 12 | 97 |
+| 90d | 2026-09-21 | 2 | 62 | 17 | 119 | 13 | 125 |
+| last180d | 2026-06-23 | 5 | 130 | 25 | 241 | 18 | 358 |
+| 360d | 2025-12-25 | 6 | 214 | 41 | 401 | 28 | 530 |
+| last720d | 2024-12-30 | 8 | 342 | 49 | 686 | 39 | 1156 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:06:35Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:58:40Z._
