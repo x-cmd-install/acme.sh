@@ -45,22 +45,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 48,072 · **Forks**: 5,723 · **Open issues**: 3,880 · **Contributors**: 706
+- **Stars**: 48,073 · **Forks**: 5,724 · **Open issues**: 3,881 · **Contributors**: 706
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1721 · **Open PRs**: 61 · **Closed issues**: 3829 · **Open issues**: 51 · **Commits**: 7029
+- **Releases**: 52 · **Merged PRs**: 1723 · **Open PRs**: 60 · **Closed issues**: 3832 · **Open issues**: 49 · **Commits**: 7029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 19 | 6 | 34 | 10 | 56 |
-| last60d | 2026-10-21 | 2 | 43 | 11 | 77 | 12 | 97 |
-| 90d | 2026-09-21 | 2 | 62 | 17 | 119 | 13 | 125 |
-| last180d | 2026-06-23 | 5 | 130 | 25 | 241 | 18 | 358 |
-| 360d | 2025-12-25 | 6 | 214 | 41 | 401 | 28 | 530 |
-| last720d | 2024-12-30 | 8 | 342 | 49 | 686 | 39 | 1156 |
+| 30d | 2026-11-21 | 1 | 21 | 5 | 36 | 8 | 55 |
+| last60d | 2026-10-22 | 2 | 45 | 10 | 78 | 10 | 86 |
+| 90d | 2026-09-22 | 2 | 63 | 16 | 120 | 11 | 116 |
+| last180d | 2026-06-24 | 5 | 131 | 24 | 241 | 16 | 356 |
+| 360d | 2025-12-26 | 6 | 216 | 40 | 403 | 26 | 509 |
+| last720d | 2024-12-31 | 8 | 343 | 48 | 689 | 37 | 1156 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:58:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:46:46Z._
