@@ -45,22 +45,38 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 48,077 · **Forks**: 5,730 · **Open issues**: 3,890 · **Contributors**: 706
+- **Stars**: 48,082 · **Forks**: 5,731 · **Open issues**: 3,892 · **Contributors**: 706
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1726 · **Open PRs**: 62 · **Closed issues**: 3839 · **Open issues**: 51 · **Commits**: 7029
+- **Releases**: 52 · **Merged PRs**: 1726 · **Open PRs**: 63 · **Closed issues**: 3840 · **Open issues**: 52 · **Commits**: 7029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 23 | 7 | 40 | 8 | 55 |
-| last60d | 2026-10-24 | 2 | 47 | 12 | 85 | 12 | 86 |
-| 90d | 2026-09-24 | 2 | 66 | 18 | 126 | 13 | 116 |
-| last180d | 2026-06-26 | 5 | 133 | 26 | 248 | 18 | 356 |
-| 360d | 2025-12-28 | 6 | 215 | 42 | 409 | 28 | 509 |
-| last720d | 2025-01-02 | 8 | 346 | 50 | 695 | 39 | 1146 |
+| 30d | 2026-11-24 | 1 | 23 | 8 | 41 | 9 | 55 |
+| last60d | 2026-10-25 | 2 | 47 | 13 | 86 | 13 | 86 |
+| 90d | 2026-09-25 | 2 | 66 | 19 | 127 | 14 | 116 |
+| last180d | 2026-06-27 | 5 | 132 | 27 | 249 | 19 | 356 |
+| 360d | 2025-12-29 | 6 | 214 | 43 | 409 | 29 | 509 |
+| last720d | 2025-01-03 | 8 | 345 | 51 | 695 | 40 | 1144 |
+
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/acme.sh). **14** are ✅ on the latest upstream release, **39** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.1.8+~0.0.f76fbac+~0.0.7aff584` | ⚠️ outdated |
+| Debian 14 | `3.1.8+~0.0.f76fbac+~0.0.7aff584` | ⚠️ outdated |
+| Debian 13 | `3.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.1.2+~cs0.0.20251126` | ⚠️ outdated |
+| Arch | `3.1.8` | ✅ latest |
+| Homebrew | `3.1.8` | ✅ latest |
+| Nix unstable | `3.1.8` | ✅ latest |
+| Void | `3.1.7` | ⚠️ outdated |
+| Alpine edge | `3.1.8` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +87,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:13:09Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:53Z._
