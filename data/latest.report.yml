@@ -7,7 +7,7 @@ about:
   latestVersion: "3.1.8"
   latestRelease: "3.1.8"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T07:19:46Z
+  collectedAt: 2026-12-25T07:06:56Z
 timeline:
   created: 2015-12-26
   lastCommit: 2026-12-19
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-12-10
   lastPrerelease: 
 popularity:
-  star: 48082
+  star: 48087
   watcher: 468
-  fork: 5731
+  fork: 5730
   release: 52
   contributor: 706
-  pullRequest: 2663
-  issue: 3892
+  pullRequest: 2665
+  issue: 3895
 language:
   Shell: 2259253
   Dockerfile: 2548
 totalBytes: 2261801
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 1
-    mergedPR: 23
-    openPR: 8
-    closedIssue: 41
+    mergedPR: 27
+    openPR: 6
+    closedIssue: 44
     openIssue: 9
     commit: 55
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 2
-    mergedPR: 47
-    openPR: 13
-    closedIssue: 86
-    openIssue: 13
+    mergedPR: 51
+    openPR: 11
+    closedIssue: 89
+    openIssue: 12
     commit: 86
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 2
-    mergedPR: 66
-    openPR: 19
-    closedIssue: 127
+    mergedPR: 69
+    openPR: 16
+    closedIssue: 128
     openIssue: 14
     commit: 116
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 5
-    mergedPR: 132
-    openPR: 27
-    closedIssue: 249
+    mergedPR: 136
+    openPR: 24
+    closedIssue: 252
     openIssue: 19
     commit: 356
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 6
-    mergedPR: 214
-    openPR: 43
-    closedIssue: 409
+    mergedPR: 217
+    openPR: 40
+    closedIssue: 410
     openIssue: 29
     commit: 509
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 8
-    mergedPR: 345
-    openPR: 51
-    closedIssue: 695
+    mergedPR: 349
+    openPR: 48
+    closedIssue: 697
     openIssue: 40
-    commit: 1144
+    commit: 1142
 total:
   release: 52
-  mergedPR: 1726
-  openPR: 63
-  closedIssue: 3840
+  mergedPR: 1730
+  openPR: 60
+  closedIssue: 3843
   openIssue: 52
   commit: 7029
 ---
 path: /home/runner/.x-repo/github.com/acmesh-official/acme.sh
-collectedAt: 2026-12-24T07:19:48Z
+collectedAt: 2026-12-25T07:06:57Z
 loc:
   Sh:
     code: 55083
