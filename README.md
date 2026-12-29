@@ -22,16 +22,6 @@ Total: **55,166** lines of code across **316** files in the top 5 languages.
 | Dockerfile | 83 | 1 | 15 | 1 |
 | Markdown | 0 | 1,054 | 375 | 5 |
 
-## OpenSSF Scorecard
-
-Overall score: **5 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/acmesh-official/acme.sh>
@@ -45,22 +35,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 48,099 · **Forks**: 5,735 · **Open issues**: 3,900 · **Contributors**: 706
+- **Stars**: 48,107 · **Forks**: 5,738 · **Open issues**: 3,902 · **Contributors**: 706
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1732 · **Open PRs**: 64 · **Closed issues**: 3846 · **Open issues**: 54 · **Commits**: 7029
+- **Releases**: 52 · **Merged PRs**: 1734 · **Open PRs**: 63 · **Closed issues**: 3849 · **Open issues**: 53 · **Commits**: 7029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 29 | 10 | 43 | 12 | 47 |
-| last60d | 2026-10-29 | 2 | 50 | 14 | 86 | 14 | 84 |
-| 90d | 2026-09-29 | 2 | 70 | 18 | 129 | 16 | 115 |
-| last180d | 2026-07-01 | 5 | 135 | 28 | 248 | 22 | 260 |
-| 360d | 2026-01-02 | 6 | 217 | 44 | 412 | 31 | 499 |
-| last720d | 2025-01-07 | 8 | 349 | 52 | 697 | 42 | 1140 |
+| 30d | 2026-11-29 | 1 | 30 | 9 | 43 | 11 | 0 |
+| last60d | 2026-10-30 | 2 | 49 | 13 | 86 | 13 | 0 |
+| 90d | 2026-09-30 | 2 | 72 | 16 | 132 | 15 | 0 |
+| last180d | 2026-07-02 | 5 | 135 | 27 | 243 | 21 | 0 |
+| 360d | 2026-01-03 | 6 | 219 | 43 | 413 | 30 | 0 |
+| last720d | 2025-01-08 | 8 | 351 | 51 | 699 | 41 | 1138 |
 
 ## Improve this data
 
@@ -71,4 +61,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:21:00Z._
