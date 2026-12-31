@@ -22,6 +22,16 @@ Total: **55,166** lines of code across **316** files in the top 5 languages.
 | Dockerfile | 83 | 1 | 15 | 1 |
 | Markdown | 0 | 1,054 | 375 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.7 / 10**
+
+Lowest-scoring checks:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## Source
 
 - **Upstream**: <https://github.com/acmesh-official/acme.sh>
@@ -35,22 +45,22 @@ Total: **55,166** lines of code across **316** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 48,112 · **Forks**: 5,736 · **Open issues**: 3,903 · **Contributors**: 706
+- **Stars**: 48,117 · **Forks**: 5,739 · **Open issues**: 3,908 · **Contributors**: 706
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1734 · **Open PRs**: 64 · **Closed issues**: 3850 · **Open issues**: 53 · **Commits**: 7029
+- **Releases**: 52 · **Merged PRs**: 1734 · **Open PRs**: 65 · **Closed issues**: 3855 · **Open issues**: 53 · **Commits**: 7029
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 29 | 9 | 42 | 11 | 47 |
-| last60d | 2026-10-31 | 2 | 49 | 14 | 87 | 13 | 84 |
-| 90d | 2026-10-01 | 2 | 72 | 17 | 133 | 15 | 115 |
-| last180d | 2026-07-03 | 5 | 133 | 28 | 242 | 21 | 260 |
-| 360d | 2026-01-04 | 6 | 217 | 44 | 411 | 30 | 499 |
-| last720d | 2025-01-09 | 8 | 351 | 52 | 699 | 41 | 1136 |
+| 30d | 2026-12-01 | 1 | 27 | 9 | 45 | 11 | 47 |
+| last60d | 2026-11-01 | 2 | 47 | 15 | 91 | 13 | 84 |
+| 90d | 2026-10-02 | 2 | 72 | 18 | 138 | 15 | 115 |
+| last180d | 2026-07-04 | 5 | 131 | 29 | 246 | 21 | 260 |
+| 360d | 2026-01-05 | 6 | 217 | 45 | 413 | 30 | 499 |
+| last720d | 2025-01-10 | 8 | 349 | 53 | 704 | 41 | 1134 |
 
 ## Improve this data
 
@@ -61,4 +71,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:36:37Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:37:52Z._

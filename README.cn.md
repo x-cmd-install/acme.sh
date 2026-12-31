@@ -22,6 +22,16 @@ x install acme.sh
 | Dockerfile | 83 | 1 | 15 | 1 |
 | Markdown | 0 | 1,054 | 375 | 5 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **4.7 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/acmesh-official/acme.sh>
@@ -35,22 +45,22 @@ x install acme.sh
 
 ## 流行度
 
-- **Star**: 48,112 · **Fork**: 5,736 · **开放 issue**: 3,903 · **贡献者**: 706
+- **Star**: 48,117 · **Fork**: 5,739 · **开放 issue**: 3,908 · **贡献者**: 706
 
 ## 累计统计
 
-- **发布数**: 52 · **已合并 PR**: 1734 · **开放 PR**: 64 · **已关闭 issue**: 3850 · **开放 issue**: 53 · **提交数**: 7029
+- **发布数**: 52 · **已合并 PR**: 1734 · **开放 PR**: 65 · **已关闭 issue**: 3855 · **开放 issue**: 53 · **提交数**: 7029
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 29 | 9 | 42 | 11 | 47 |
-| last60d | 2026-10-31 | 2 | 49 | 14 | 87 | 13 | 84 |
-| 90d | 2026-10-01 | 2 | 72 | 17 | 133 | 15 | 115 |
-| last180d | 2026-07-03 | 5 | 133 | 28 | 242 | 21 | 260 |
-| 360d | 2026-01-04 | 6 | 217 | 44 | 411 | 30 | 499 |
-| last720d | 2025-01-09 | 8 | 351 | 52 | 699 | 41 | 1136 |
+| 30d | 2026-12-01 | 1 | 27 | 9 | 45 | 11 | 47 |
+| last60d | 2026-11-01 | 2 | 47 | 15 | 91 | 13 | 84 |
+| 90d | 2026-10-02 | 2 | 72 | 18 | 138 | 15 | 115 |
+| last180d | 2026-07-04 | 5 | 131 | 29 | 246 | 21 | 260 |
+| 360d | 2026-01-05 | 6 | 217 | 45 | 413 | 30 | 499 |
+| last720d | 2025-01-10 | 8 | 349 | 53 | 704 | 41 | 1134 |
 
 ## 改进这些数据
 
@@ -61,4 +71,4 @@ acme.sh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:36:37Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:37:52Z._
