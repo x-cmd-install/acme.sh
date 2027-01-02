@@ -14,11 +14,11 @@ x install acme.sh
 
 ## Code insight
 
-Total: **55,166** lines of code across **316** files in the top 5 languages.
+Total: **55,756** lines of code across **319** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Sh | 55,083 | 7,708 | 9,762 | 310 |
+| Sh | 55,673 | 7,843 | 9,861 | 313 |
 | Dockerfile | 83 | 1 | 15 | 1 |
 | Markdown | 0 | 1,054 | 375 | 5 |
 
@@ -41,26 +41,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.1.8` (2026-12-10)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 48,121 · **Forks**: 5,739 · **Open issues**: 3,908 · **Contributors**: 705
+- **Stars**: 48,126 · **Forks**: 5,739 · **Open issues**: 3,908 · **Contributors**: 715
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 1734 · **Open PRs**: 66 · **Closed issues**: 3855 · **Open issues**: 53 · **Commits**: 7029
+- **Releases**: 52 · **Merged PRs**: 1735 · **Open PRs**: 67 · **Closed issues**: 3858 · **Open issues**: 50 · **Commits**: 7058
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 26 | 10 | 45 | 11 | 47 |
-| last60d | 2026-11-02 | 2 | 47 | 16 | 91 | 13 | 84 |
-| 90d | 2026-10-03 | 2 | 72 | 19 | 138 | 15 | 115 |
-| last180d | 2026-07-05 | 5 | 130 | 30 | 244 | 21 | 260 |
-| 360d | 2026-01-06 | 6 | 216 | 46 | 413 | 30 | 499 |
-| last720d | 2025-01-11 | 8 | 349 | 54 | 704 | 41 | 1130 |
+| 30d | 2026-12-03 | 1 | 25 | 11 | 47 | 8 | 75 |
+| last60d | 2026-11-03 | 2 | 48 | 17 | 93 | 10 | 112 |
+| 90d | 2026-10-04 | 2 | 73 | 20 | 136 | 12 | 143 |
+| last180d | 2026-07-06 | 5 | 123 | 31 | 244 | 18 | 288 |
+| 360d | 2026-01-07 | 6 | 217 | 47 | 416 | 27 | 527 |
+| last720d | 2025-01-12 | 8 | 349 | 55 | 706 | 38 | 1157 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for acme.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:00:12Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:21:30Z._
