@@ -2,95 +2,95 @@ about:
   description: "A pure Unix shell script ACME client for SSL / TLS certificate automation"
   license: GPL-3.0
   homepage: https://acme.sh
-  head: f5e0d74
+  head: 828a5db
   archived: false
   latestVersion: "3.1.8"
   latestRelease: "3.1.8"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:59:47Z
+  collectedAt: 2027-01-02T07:21:08Z
 timeline:
   created: 2015-12-26
-  lastCommit: 2026-12-19
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-10
   lastRelease: 2026-12-10
   lastPrerelease: 
 popularity:
-  star: 48121
+  star: 48126
   watcher: 467
   fork: 5739
   release: 52
-  contributor: 705
-  pullRequest: 2674
+  contributor: 715
+  pullRequest: 2676
   issue: 3908
 language:
-  Shell: 2259253
+  Shell: 2290655
   Dockerfile: 2548
-totalBytes: 2261801
+totalBytes: 2293203
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 26
-    openPR: 10
-    closedIssue: 45
-    openIssue: 11
-    commit: 47
+    mergedPR: 25
+    openPR: 11
+    closedIssue: 47
+    openIssue: 8
+    commit: 75
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
-    mergedPR: 47
-    openPR: 16
-    closedIssue: 91
-    openIssue: 13
-    commit: 84
+    mergedPR: 48
+    openPR: 17
+    closedIssue: 93
+    openIssue: 10
+    commit: 112
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
-    mergedPR: 72
-    openPR: 19
-    closedIssue: 138
-    openIssue: 15
-    commit: 115
+    mergedPR: 73
+    openPR: 20
+    closedIssue: 136
+    openIssue: 12
+    commit: 143
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 5
-    mergedPR: 130
-    openPR: 30
+    mergedPR: 123
+    openPR: 31
     closedIssue: 244
-    openIssue: 21
-    commit: 260
+    openIssue: 18
+    commit: 288
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 6
-    mergedPR: 216
-    openPR: 46
-    closedIssue: 413
-    openIssue: 30
-    commit: 499
+    mergedPR: 217
+    openPR: 47
+    closedIssue: 416
+    openIssue: 27
+    commit: 527
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 8
     mergedPR: 349
-    openPR: 54
-    closedIssue: 704
-    openIssue: 41
-    commit: 1130
+    openPR: 55
+    closedIssue: 706
+    openIssue: 38
+    commit: 1157
 total:
   release: 52
-  mergedPR: 1734
-  openPR: 66
-  closedIssue: 3855
-  openIssue: 53
-  commit: 7029
+  mergedPR: 1735
+  openPR: 67
+  closedIssue: 3858
+  openIssue: 50
+  commit: 7058
 ---
 path: /home/runner/.x-repo/github.com/acmesh-official/acme.sh
-collectedAt: 2027-01-01T07:59:51Z
+collectedAt: 2027-01-02T07:21:10Z
 loc:
   Sh:
-    code: 55083
-    comments: 7708
-    blanks: 9762
-    files: 310
+    code: 55673
+    comments: 7843
+    blanks: 9861
+    files: 313
   Dockerfile:
     code: 83
     comments: 1
@@ -102,10 +102,10 @@ loc:
     blanks: 375
     files: 5
 total:
-  code: 55204
-  comments: 8763
-  blanks: 10152
-  files: 316
+  code: 55794
+  comments: 8898
+  blanks: 10251
+  files: 319
 ---
 date: "2026-12-28"
 repo:
